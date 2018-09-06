@@ -9,9 +9,5 @@ Suffix Array, Suffix Trees :
 * https://www.hackerearth.com/practice/notes/trie-suffix-tree-suffix-array/
 * https://web.stanford.edu/class/cs97si/
 
-Github API docs:
-https://developer.github.com/v3/
-https://developer.github.com/v4/
-
-Stripe API docs:
-https://stripe.com/docs/api
+Bit dwindling:
+https://graphics.stanford.edu/~seander/bithacks.html
