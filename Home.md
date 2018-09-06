@@ -13,3 +13,6 @@ Suffix Array, Suffix Trees :
 
 Bit dwindling:
 https://graphics.stanford.edu/~seander/bithacks.html
+
+CS Stanford:
+http://cslibrary.stanford.edu/
