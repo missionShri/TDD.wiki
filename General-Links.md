@@ -1,4 +1,6 @@
 
+*https://www.quora.com/Is-practicing-500-programming-questions-on-LeetCode-HackerEarth-etc-enough-to-prepare-for-a-Google-interview
+ 
 * https://medium.freecodecamp.org/coding-interviews-for-dummies-5e048933b82b
 * https://github.com/yangshun/tech-interview-handbook/tree/master/preparing
 * https://medium.freecodecamp.org/what-i-learned-from-programming-interviews-29ba49c9b851
